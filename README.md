@@ -1,7 +1,7 @@
-# gh-traffic
+# GitHub Traffic History
 
 GitHub keeps repo traffic (views, clones, unique visitors) for 14 days, then deletes it.
-gh-traffic saves it to a local SQLite file every time it runs, so you keep the whole
+This tool saves it to a local SQLite file every time it runs, so you keep the whole
 history and get all-time totals for every repo you own.
 
 - **One-tap window**: each repo's views, unique visitors, clones and unique cloners, for
